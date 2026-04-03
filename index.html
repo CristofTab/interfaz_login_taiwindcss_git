@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>CASH - Login</title>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="flex flex-col md:flex-row bg-white rounded-2xl shadow-2xl overflow-hidden max-w-4xl w-full mx-4">
+        
+        <div class="md:w-1/2 bg-[#2d5a27] p-10 text-white flex flex-col justify-center">
+            <h1 class="text-5xl font-extrabold tracking-tight mb-4">CASH</h1>
+            <p class="text-lg font-medium opacity-90 border-l-4 border-green-400 pl-4">
+                Consultoría de Administración de Software y Hardware.
+            </p>
+            <p class="mt-6 text-sm leading-relaxed text-green-100">
+                Maximizamos el rendimiento de tu infraestructura tecnológica con soluciones financieras y técnicas a medida.
+            </p>
+            <div class="mt-8">
+                <span class="text-xs uppercase tracking-widest text-green-300 font-bold">Potenciando tu Capital Tecnológico</span>
+            </div>
+        </div>
+
+        <div class="md:w-1/2 p-8 md:p-12">
+            <div class="text-center md:text-left mb-8">
+                <h2 class="text-2xl font-bold text-gray-800">Bienvenido de nuevo</h2>
+                <p class="text-gray-500 text-sm">Ingresa a tu panel de administración</p>
+            </div>
+
+            <form action="#" class="space-y-5">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700">Usuario o Email</label>
+                    <input type="email" placeholder="ejemplo@cash.com" 
+                        class="w-full mt-2 px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-[#2d5a27] focus:bg-white focus:outline-none transition duration-300">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700">Contraseña</label>
+                    <input type="password" placeholder="••••••••" 
+                        class="w-full mt-2 px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-[#2d5a27] focus:bg-white focus:outline-none transition duration-300">
+                </div>
+
+                <div class="flex items-center justify-between text-xs">
+                    <label class="flex items-center text-gray-600 cursor-pointer">
+                        <input type="checkbox" class="mr-2 accent-[#2d5a27]"> Recordarme
+                    </label>
+                    <a href="#" class="text-[#2d5a27] font-semibold hover:underline">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="submit" 
+                    class="w-full bg-[#2d5a27] hover:bg-[#23471e] text-white font-bold py-3 rounded-lg shadow-lg transform transition active:scale-95 duration-200">
+                    Iniciar Sesión
+                </button>
+            </form>
+
+            <div class="mt-8 text-center">
+                <p class="text-sm text-gray-500">
+                    ¿No tienes acceso? 
+                    <a href="#" class="text-[#2d5a27] font-bold hover:underline">Contacta con IT</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
